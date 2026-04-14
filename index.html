@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>porfolio card</title>
+    <style>
+        body{
+            font-family: Arial;
+            background-color: rgb(184, 188, 184);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+
+        }
+        .card{
+            background-color:rgb(180, 243, 196);
+            border-radius: 15px;
+            width: 350px;
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(red, green, blue, alpha);
+            animation: fadeln 1s ease forwards;
+        }
+        .card img{
+            width: 200px;
+            height: 200px;
+            border:3px solid black;
+            object-fit: cover;
+            animation: popln 1s ease forwards;
+            border-radius: 50px;
+        }
+        .card h2{
+            margin: 15px 0 5px 0;
+            font-size: 22px;
+            color: rgb(84, 7, 250);
+
+        }
+        .card h4{
+            margin: 0 0 15px 0;
+            font-weight: normal;
+            color: rgb(111, 15, 7);
+        }
+        .card p{
+            font-size: 14px;
+            color: rgb(6, 88, 1);
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+        .skills{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+        .skills span{
+            background-color: rgb(163, 163, 251);
+            color:black;
+            padding: 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            transition: transform 0.3s,backgroud-color 0.3s;
+            cursor: default;
+        }
+        .skills span:hover{
+            transform: scale(1.1);
+            background-color: rgb(248, 112, 112);
+        }
+        .btns{
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+        .btns button{
+            padding: 8px 16px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: transform 0.35,background-color 0.35;
+        }
+        .btn-contact{
+            background-color: rgb(115, 113, 113);
+            color: whitesmoke;
+        }
+        .btn-contact:hover{
+            background-color: rgb(14, 14, 201);
+            transform: scale(1.05);
+        }
+        .btn-download{
+            background-color: rgb(78, 76, 76);
+            color: whitesmoke;
+        }
+        .btn-download:hover{
+            background-color: rgb(16, 16, 216);
+            transform: scale(1.05);
+        }
+        .footer{
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+            color: rgb(139, 14, 184);
+            margin-top: 10px;
+        }
+        @keyframes fadeln{
+            from{opacity:0; transform: translateY(50px);}
+            to{opacity:1;transform: translateY(0);}
+        }
+        @keyframes popln{
+           from{opacity:0; transform: translateY(50px);}
+            to{opacity:1;transform: translateY(0);} 
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img src="nan1.jpeg" alt="My Photo">
+        <h2>Nandini k</h2>
+        <h4>Computer Science and Engineering</h4>
+        <p>I am a Computer Science and Engineering Student from Government Engineering College. Learning about new technologoies always fascinates me.</p>
+        <div class="skills">
+            <span>C programing</span>
+            <span>Python programing</span>
+            <span>Java</span>
+            <span>html</span>
+            <span>C++</span>
+            <span>ML</span>
+        </div>
+        <div class="btns">
+            <button class="btn-contact" id="contactBtn">Contact Me</button>
+            <button class="btn-download" id="downloadBtn">Download CV</button>
+        </div>
+        <div class="footer">
+            <span>Location:Chitradurga</span>
+            <span>Experience:Fresher</span>
+        </div>
+    </div>
+    <!-- <button>click</button> -->
+
+    <script>
+        let contactButton=document.getElementById("contactBtn");
+        contactButton.addEventListener("click",function(){
+            alert("91*******  na*******@gmail.com")
+        });
+ let downloadButton=document.getElementById("downloadBtn");
+       downloadButton .addEventListener("click",function(){
+            alert("download here")
+        });
+
+    </script>
+</body>
+</html>
